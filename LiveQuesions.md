@@ -54,6 +54,7 @@
 - Can I see the menu, please? 可以給我看菜單嗎?
 - What do you recommend? 你推薦什麼?
 - Can I have the bill, please? 請幫我結帳。
+- Check, please 請幫我結帳。
 - Do you accept credit cards? 你們收信用卡嗎?
 - Do you have this in a larger size? 這件有大一點的尺寸嗎?
 - Can I try this on? 我可以試穿嗎?
