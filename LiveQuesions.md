@@ -42,6 +42,8 @@
 
 ## 五、問路與交通
 
+- where can I buy a ticket to ICONSIAM? 請問去 ICONSIAM 的船票在哪裡買?
+- do I buy a ticket here for ICONSIAM? 請問去 ICONSIAM 的票是在這裡買嗎?
 - How do I get to the station? 我怎麼去車站?
 - Is this the right way to...? 這是往……的路嗎?
 - Where can I catch a bus? 哪裡可以搭公車?
